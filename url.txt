@@ -1,0 +1,9 @@
+Dataset:
+https://www.kaggle.com/datasets/sumedh1507/teen-phone-addiction/data
+
+Model:
+https://drive.google.com/file/d/1q9g56Yfv85JBYXyfQiqOWxa-oMEMKS_n/view?usp=share_link
+
+Deploy:
+https://huggingface.co/spaces/Farhannarendraa/teenaddiction/tree/main
+
